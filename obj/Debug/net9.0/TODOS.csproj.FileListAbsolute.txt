@@ -318,3 +318,4 @@ C:\Users\dell\Desktop\4GI(2025)\.NET\TP1-Equation\TODOS\obj\Debug\net9.0\refint\
 C:\Users\dell\Desktop\4GI(2025)\.NET\TP1-Equation\TODOS\obj\Debug\net9.0\TODOS.pdb
 C:\Users\dell\Desktop\4GI(2025)\.NET\TP1-Equation\TODOS\obj\Debug\net9.0\TODOS.genruntimeconfig.cache
 C:\Users\dell\Desktop\4GI(2025)\.NET\TP1-Equation\TODOS\obj\Debug\net9.0\ref\TODOS.dll
+C:\Users\dell\Desktop\4GI(2025)\.NET\TP1-Equation\TODOS\obj\Debug\net9.0\TODOS.sourcelink.json
